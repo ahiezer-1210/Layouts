@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;   
+  align-items: center;       
+  gap: 20px;
+  background: linear-gradient(to right, rgb(156, 190, 228), rgba(209, 204, 148, 0.89));
+}
+
+a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 80px;
+  height: 80px;
+  background-color: rgb(111, 131, 197);
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  border-radius: 50%;  
+  font-size: 20px;
+}
